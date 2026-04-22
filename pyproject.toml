@@ -1,0 +1,9 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quant2-tp2-rr2"
+version = "0.1.0"
+description = "TP2/RR2 options research pipeline for malformed wide daily option exports"
+requires-python = ">=3.10"

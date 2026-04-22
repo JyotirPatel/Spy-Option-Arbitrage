@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+*.egg-info/
+dist/
+build/
+.DS_Store
+.venv/
+venv/
+
+# Large data files — store in cloud storage (S3, GDrive, etc.)
+data/
+artifacts/
+reports/
+
